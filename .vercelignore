@@ -1,0 +1,11 @@
+.hallmark
+README.md
+mobile.png
+preview.png
+work.png
+assets/geist.woff2
+assets/OFL.txt
+assets/lake.jpg
+.env*
+node_modules
+.DS_Store

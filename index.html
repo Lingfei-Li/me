@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lingfei Li on building merchant tools at DoorDash, catalog systems at AWS and teams that stay close to the people using their software.">
+  <title>Lingfei Li</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.perspectives { display: none }</style></noscript>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top">
+      <svg width="26" height="24" viewBox="0 0 35 32" aria-hidden="true">
+        <path d="M0 29 12 3h8L8 29zm12 0L24 3h8L20 29zm13 0 4-9 5 9z"/>
+      </svg>
+      Lingfei Li
+    </a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#management">Teams</a>
+      <a href="#earlier">Roots</a>
+      <a href="#social">Elsewhere</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro hero">
+      <h1>Can you show me<br>how you do it today?</h1>
+      <p>I build software with the people who use it.</p>
+      <a href="#social">Get in touch</a>
+    </div>
+
+    <section id="work">
+      <div class="work-head">
+        <div class="work-label">
+          <h2>What I’ve built</h2>
+          <button id="reset-work" hidden>Show all work</button>
+        </div>
+        <button class="stage" type="button" data-view="build" aria-pressed="false" aria-controls="work-list" disabled>
+          <canvas width="300" height="300" aria-hidden="true" hidden></canvas>
+          <span>0 → 1<small>Building from scratch</small></span>
+        </button>
+        <button class="stage" type="button" data-view="scale" aria-pressed="false" aria-controls="work-list" disabled>
+          <canvas width="300" height="300" aria-hidden="true" hidden></canvas>
+          <span>1 → 100<small>Scaling up</small></span>
+        </button>
+      </div>
+      <div class="perspectives">
+        <div class="lenses" role="group" aria-label="Work perspective" hidden>
+          <button data-lens="people" aria-pressed="true">People</button>
+          <button data-lens="product" aria-pressed="false">Product</button>
+          <button data-lens="engineering" aria-pressed="false">Engineering</button>
+        </div>
+      </div>
+      <div class="projects" id="work-list">
+        <article>
+          <div class="byline"><h3>DoorDash New Verticals</h3>
+            <p data-angle="people">Grocers help shape the storefront.</p>
+            <p data-angle="product">Online stores for grocery and liquor merchants.</p>
+            <p data-angle="engineering">Keeping shelves and online carts in sync.</p>
+          </div>
+          <div class="phase" data-stage="build">
+            <h4>0 → 1</h4>
+            <ul aria-label="DoorDash New Verticals, building from scratch">
+              <li><details>
+                <summary>Storefront</summary>
+                <p data-angle="people">I walk through the store’s workflow with merchants. The steps our design misses shape the next release.</p>
+                <p data-angle="product">Merchants run their own storefronts, from listing products to filling orders.</p>
+                <p data-angle="engineering">The storefront connects the merchant’s catalog, inventory and fulfillment systems.</p>
+              </details></li>
+              <li><details>
+                <summary>Merchant Agents</summary>
+                <p data-angle="people">A price looks wrong online. Where did it change?</p>
+                <p data-angle="product">I shipped agents for onboarding and pricing and inventory checks. Together with our audit tools, they save over 1,000 hours a year.</p>
+                <p data-angle="engineering">Language models help diagnose pricing and inventory issues. Vision models and vector search support catalog audits.</p>
+              </details></li>
+              <li><details>
+                <summary>Shipped Selection</summary>
+                <p data-angle="people">I pitched Shipped Selection, secured funding and saw it grow into a dedicated team.</p>
+                <p data-angle="product">The average basket was three times the size of a regular order.</p>
+                <p data-angle="engineering">Which delivery estimates still hold when an item ships from farther away?</p>
+              </details></li>
+            </ul>
+          </div>
+          <div class="phase" data-stage="scale">
+            <h4>1 → 100</h4>
+            <ul aria-label="DoorDash New Verticals, scaling up">
+              <li>Merchant Fulfillment</li>
+              <li><details>
+                <summary>Inventory Intelligence ML</summary>
+                <p data-angle="people">A shopper orders the last carton of milk. Will it still be there at pickup?</p>
+                <p data-angle="product">We predicted availability at picking time and tested the effect with holdout groups.</p>
+                <p data-angle="engineering">10 billion records, 500 million daily updates. We smoothed traffic spikes and filtered out small changes.</p>
+              </details></li>
+              <li><details>
+                <summary>Selection</summary>
+                <p data-angle="people">When a shopper can’t find an item, I check the catalog, availability and search.</p>
+                <p data-angle="product">In 2025, better selection, availability predictions and discovery generated $71 million in incremental gross merchandise value.</p>
+                <p data-angle="engineering">We audited selection with vision models and vector search, then measured discovery with A/B tests and holdouts.</p>
+              </details></li>
+              <li>Integration</li>
+            </ul>
+          </div>
+        </article>
+        <article>
+          <div class="byline"><h3>AWS</h3>
+            <p data-angle="people">AWS engineers and partners shared a catalog.</p>
+            <p data-angle="product">One place to manage product data.</p>
+            <p data-angle="engineering">Two systems editing the same records.</p>
+          </div>
+          <div class="phase" data-stage="build">
+            <h4>0 → 1</h4>
+            <ul aria-label="AWS, building from scratch">
+              <li><details>
+                <summary>Amazon-Oracle two-way sync</summary>
+                <p data-angle="people">Teams still using Oracle needed to share changes with colleagues already on Amazon’s platform.</p>
+                <p data-angle="product">A change in either catalog carried over to the other.</p>
+                <p data-angle="engineering">I led the two-way sync and designed event-sourced services and two-phase commit locking for Amazon’s platform.</p>
+              </details></li>
+              <li><details>
+                <summary>Fine-grained access control</summary>
+                <p data-angle="people">What should a partner see when they open a shared record?</p>
+                <p data-angle="product">Teams could share catalog records with selected collaborators.</p>
+                <p data-angle="engineering">I built fine-grained access control for Amazon’s product lifecycle management platform.</p>
+              </details></li>
+              <li><details>
+                <summary>APLM APIs</summary>
+                <p data-angle="people">I start with the first API call a partner needs to make.</p>
+                <p data-angle="product">Partners could connect their tools directly to Amazon’s catalog.</p>
+                <p data-angle="engineering">I defined the external interface for Amazon’s product lifecycle management platform, covering over 50 APIs.</p>
+              </details></li>
+            </ul>
+          </div>
+          <div class="phase" data-stage="scale">
+            <h4>1 → 100</h4>
+            <ul aria-label="AWS, scaling up">
+              <li><details>
+                <summary>AWS and Lab126 migration</summary>
+                <p data-angle="people">I led the migration for 7,000 people across AWS and Lab126.</p>
+                <p data-angle="product">Moving off third-party software saved $15 million a year in licensing fees.</p>
+                <p data-angle="engineering">We moved the catalog onto Amazon’s platform to integrate with internal systems.</p>
+              </details></li>
+              <li>Search System</li>
+            </ul>
+          </div>
+        </article>
+        <article>
+          <div class="byline"><h3>On my own time</h3>
+            <div data-stage-note="build">
+            <p data-angle="people">An xMusic listener became a pen pal.</p>
+            <p data-angle="product">A gesture-controlled music player for iOS.</p>
+            <p data-angle="engineering">Playback gestures in Objective-C.</p>
+            </div>
+            <div data-stage-note="scale" hidden>
+              <p data-angle="people">Who needs to know when a patent changes?</p>
+              <p data-angle="product">Which changes deserve an alert?</p>
+              <p data-angle="engineering">Finding changes in patent histories.</p>
+            </div>
+          </div>
+          <div class="phase" data-stage="build">
+            <h4>0 → 1</h4>
+            <ul aria-label="On my own time, building from scratch">
+              <li>Codemon</li>
+              <li>Kona Care</li>
+              <li><a href="https://github.com/Lingfei-Li/Yeti">Yeti</a></li>
+              <li>Under 21</li>
+              <li><details id="xmusic">
+                <summary>xMusic</summary>
+                <p data-angle="people">Listeners kept asking for customization. Their App Store reviews convinced me to add wallpaper, font and text size controls.</p>
+                <p data-angle="product">In 2012, I kept bumping the screen while replaying English lessons on my iPad. I built xMusic so I could rewind with a gesture.</p>
+                <p data-angle="engineering">I replaced the Now Playing buttons with gestures in Objective-C.</p>
+                <p><a href="assets/archive/xmusic-csdn-2012.pdf">CSDN interview</a> (PDF in Chinese, December 2012)</p>
+              </details></li>
+            </ul>
+          </div>
+          <div class="phase" data-stage="scale">
+            <h4>1 → 100</h4>
+            <ul aria-label="On my own time, scaling up">
+              <li>IP Patent Tracking System</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="management">
+      <div class="team-label">
+        <h2>How I lead</h2>
+        <div class="lenses" role="group" aria-label="Leadership perspective" hidden>
+          <button data-lens="people" aria-pressed="true">People</button>
+          <button data-lens="product" aria-pressed="false">Product</button>
+          <button data-lens="engineering" aria-pressed="false">Engineering</button>
+        </div>
+      </div>
+      <div id="principles" aria-live="polite">
+        <div data-angle="people">
+          <h3>Engineers in the room</h3>
+          <p>I want engineers to hear the problem directly from the merchant. They ask questions I miss.</p>
+          <details>
+            <summary>Coaching and hiring</summary>
+            <p>I lead 28 people at DoorDash across the US and UK. At AWS, I built a team of 10, conducted over 300 interviews and coached five engineers through promotion.</p>
+            <p>In one-on-ones, I ask what someone wants to take on next and where I can help.</p>
+          </details>
+        </div>
+        <div data-angle="product">
+          <h3>One less step</h3>
+          <p>We walk through a merchant’s daily routine and look for a step we can remove.</p>
+          <details>
+            <summary>Testing the fix</summary>
+            <p>A missing item could be a catalog gap, a bad stock prediction or a search issue. We test each explanation with product and data science.</p>
+          </details>
+        </div>
+        <div data-angle="engineering">
+          <h3>I still ship code.</h3>
+          <p>I work in the same codebase as my team. It changes what I ask them to build.</p>
+          <details>
+            <summary>Inventory at scale</summary>
+            <p>At 500 million updates a day, small changes add up. I worked with ML engineers to decide which updates needed to go downstream.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="earlier">
+      <h2>Where I started</h2>
+      <div>
+        <h3>University of Wisconsin-Madison</h3>
+        <p>B.A. in Computer Science, 2017</p>
+        <h3>Research</h3>
+        <ul class="research">
+          <li class="mask">
+            <details>
+              <summary>3D Mask Face Anti-Spoofing with Remote Photoplethysmography</summary>
+              <p>Each heartbeat changes skin color slightly. Comparing those changes across a face helps distinguish skin from a lifelike mask.</p>
+              <div class="sources">
+                <a href="https://www.cvc.uab.es/blog/2017/02/03/3d-mask-face-anti-spoofing-with-remote-photoplethysmography/">Computer Vision Center talk</a>
+                <a href="https://www.comp.hkbu.edu.hk/v1/proj/hkpfs/pc/2/">HKBU research overview</a>
+                <a href="https://www.comp.hkbu.edu.hk/v1/proj/sre/2019/pc1/">HKBU method and references</a>
+              </div>
+            </details>
+            <span>Prof. Yuen</span>
+          </li>
+          <li>Inference and prediction of malaria transmission dynamics using time series data <span>Prof. Liu</span></li>
+        </ul>
+        <details id="acm" class="contest">
+          <summary>ACM Collegiate Programming Contest, Hong Kong 2015</summary>
+          <p>Seven problems in four hours at The Hong Kong Polytechnic University, June 13, 2015.</p>
+          <div class="gallery">
+            <a href="assets/archive/acm-2015-team.jpg"><img src="assets/archive/acm-2015-team.jpg" width="1280" height="960" loading="lazy" alt="Our group holding balloons in the computer lab"></a>
+            <a href="assets/archive/acm-2015-problems.jpg"><img src="assets/archive/acm-2015-problems.jpg" width="960" height="1280" loading="lazy" alt="Contest booklet and marked problem sheets next to the keyboard"></a>
+            <a href="assets/archive/acm-2015-desk.jpg"><img src="assets/archive/acm-2015-desk.jpg" width="1280" height="960" loading="lazy" alt="Our programming station with balloons above the monitor"></a>
+          </div>
+        </details>
+        <details id="mcm" class="contest">
+          <summary>Mathematical Contest in Modeling, 2014</summary>
+          <h4>Keep-Right Keeps Right?</h4>
+          <p>We modeled passing on a two-lane freeway using cellular automata, Java and MATLAB.</p>
+          <p>The passing lane helped most in moderate traffic. At higher densities, jams returned.</p>
+          <p><a href="assets/archive/mcm-2014-27424.pdf">Our MCM paper</a> (PDF, team 27424)</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="social">
+      <h2>Elsewhere</h2>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/lilingfei">LinkedIn</a></li>
+        <li>Rednote</li>
+        <li><a href="https://github.com/Lingfei-Li">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>Lingfei Li <a href="#top">Back to top</a></footer>
+
+  <dialog aria-labelledby="title">
+    <button id="close" aria-label="Close">×</button>
+    <h3 id="title"></h3>
+    <div id="menu" hidden>
+      <div id="lab">
+        <button data-test="delay">Latency playground</button>
+        <button data-test="motion">Motion curves</button>
+      </div>
+    </div>
+    <div id="experiment">
+      <p></p>
+      <label><span></span> <output></output>
+        <input type="range" min="0" max="1500" step="50">
+      </label>
+      <div class="lane"><i></i></div>
+      <div class="lane"><i></i></div>
+      <button id="run">Run experiment</button>
+    </div>
+  </dialog>
+</body>
+</html>

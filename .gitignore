@@ -1,0 +1,11 @@
+.DS_Store
+.env*
+node_modules/
+.hallmark/
+mobile.png
+preview.png
+work.png
+assets/geist.woff2
+assets/OFL.txt
+assets/lake.jpg
+.vercel
