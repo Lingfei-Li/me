@@ -1,0 +1,42 @@
+{
+    "id": 14040615256,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "ff7aa0ce72",
+    "server": "5331",
+    "farm": 6,
+    "title": "Greehouse",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 1,
+    "description": "",
+    "dateupload": "1398779140",
+    "views": 516,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "o"
+    ],
+    "date": "2014-04-29 13:45:40",
+    "width": 1024,
+    "height": 679,
+    "url": "https://live.staticflickr.com/5331/14040615256_ff7aa0ce72_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "14040615256_ff7aa0ce72_b",
+    "extension": "jpg"
+}

@@ -1,0 +1,42 @@
+{
+    "id": 55173113280,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "4c4b0815f3",
+    "server": "65535",
+    "farm": 66,
+    "title": "Honolulu Street",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1774681487",
+    "views": 48,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "o"
+    ],
+    "date": "2026-03-28 07:04:47",
+    "width": 683,
+    "height": 1024,
+    "url": "https://live.staticflickr.com/65535/55173113280_4c4b0815f3_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "55173113280_4c4b0815f3_b",
+    "extension": "jpg"
+}

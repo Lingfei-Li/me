@@ -1,0 +1,42 @@
+{
+    "id": 55177959642,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "b628e8c3fe",
+    "server": "65535",
+    "farm": 66,
+    "title": "Lake Chelan Winter",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1774937851",
+    "views": 46,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "o"
+    ],
+    "date": "2026-03-31 06:17:31",
+    "width": 1024,
+    "height": 683,
+    "url": "https://live.staticflickr.com/65535/55177959642_b628e8c3fe_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "55177959642_b628e8c3fe_b",
+    "extension": "jpg"
+}

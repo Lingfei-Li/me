@@ -1,0 +1,43 @@
+{
+    "id": 54127447075,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "a245e41a8a",
+    "server": "65535",
+    "farm": 66,
+    "title": "Yosemite",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1731145389",
+    "views": 55,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "4k",
+        "o"
+    ],
+    "date": "2024-11-09 09:43:09",
+    "width": 683,
+    "height": 1024,
+    "url": "https://live.staticflickr.com/65535/54127447075_a245e41a8a_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "54127447075_a245e41a8a_b",
+    "extension": "jpg"
+}

@@ -1,0 +1,43 @@
+{
+    "id": 54573531382,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "35e77c355a",
+    "server": "65535",
+    "farm": 66,
+    "title": "L1320952",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1749368605",
+    "views": 12,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "4k",
+        "o"
+    ],
+    "date": "2025-06-08 07:43:25",
+    "width": 1024,
+    "height": 375,
+    "url": "https://live.staticflickr.com/65535/54573531382_35e77c355a_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "54573531382_35e77c355a_b",
+    "extension": "jpg"
+}

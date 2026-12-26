@@ -1,0 +1,47 @@
+{
+    "id": 13622028544,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "84a388b480",
+    "server": "7443",
+    "farm": 8,
+    "title": "Dancing",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "in HKBU",
+    "dateupload": "1396613541",
+    "views": 600,
+    "tags": [
+        "film",
+        "hongkong",
+        "ae1",
+        "superia"
+    ],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "o"
+    ],
+    "date": "2014-04-04 12:12:21",
+    "width": 1024,
+    "height": 679,
+    "url": "https://live.staticflickr.com/7443/13622028544_84a388b480_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "13622028544_84a388b480_b",
+    "extension": "jpg"
+}

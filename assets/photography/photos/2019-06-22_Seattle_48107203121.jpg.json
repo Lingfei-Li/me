@@ -1,0 +1,43 @@
+{
+    "id": 48107203121,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "8abf71f0f4",
+    "server": "65535",
+    "farm": 66,
+    "title": "Seattle",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1561192971",
+    "views": 934,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "4k",
+        "o"
+    ],
+    "date": "2019-06-22 08:42:51",
+    "width": 685,
+    "height": 1024,
+    "url": "https://live.staticflickr.com/65535/48107203121_8abf71f0f4_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "48107203121_8abf71f0f4_b",
+    "extension": "jpg"
+}

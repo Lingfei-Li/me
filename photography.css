@@ -1,0 +1,14 @@
+.photo-intro { padding: clamp(56px, 7vw, 96px) 0 48px }
+.photo-intro > a { display: inline-block; margin-bottom: 32px; color: var(--color-muted) }
+.photo-intro h1 { margin-bottom: 20px }
+.photo-intro p { color: var(--color-muted) }
+.photo-collection { columns: 3; column-gap: 24px }
+.photo-collection figure { margin: 0 0 36px; break-inside: avoid }
+.photo-collection img { width: 100%; height: auto }
+.photo-collection figcaption { padding-top: 10px; font-size: .875rem; color: var(--color-muted) }
+.photo-collection figcaption strong { display: block; color: var(--color-ink); font-weight: 500 }
+.photo-collection figcaption span { display: block }
+.photo-collection figcaption p { margin-top: 8px }
+.photo-collection figcaption a { display: inline-block; margin-top: 8px }
+@media (max-width: 760px) { .photo-collection { columns: 2; column-gap: 16px } }
+@media (max-width: 480px) { .photo-collection { columns: 1 } }

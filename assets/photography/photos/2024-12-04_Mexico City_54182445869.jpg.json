@@ -1,0 +1,43 @@
+{
+    "id": 54182445869,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "1a8588f865",
+    "server": "65535",
+    "farm": 66,
+    "title": "Mexico City",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1733284475",
+    "views": 55,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "4k",
+        "o"
+    ],
+    "date": "2024-12-04 03:54:35",
+    "width": 1024,
+    "height": 768,
+    "url": "https://live.staticflickr.com/65535/54182445869_1a8588f865_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "54182445869_1a8588f865_b",
+    "extension": "jpg"
+}

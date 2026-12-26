@@ -1,0 +1,43 @@
+{
+    "id": 13514723955,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "27830799a9",
+    "server": "7152",
+    "farm": 8,
+    "title": "Alley in Sham Shui Po",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1396198475",
+    "views": 460,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "4k",
+        "o"
+    ],
+    "date": "2014-03-30 16:54:35",
+    "width": 689,
+    "height": 1024,
+    "url": "https://live.staticflickr.com/7152/13514723955_27830799a9_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "13514723955_27830799a9_b",
+    "extension": "jpg"
+}

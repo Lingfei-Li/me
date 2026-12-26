@@ -1,0 +1,41 @@
+{
+    "id": 54574585234,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "8e18bbac00",
+    "server": "65535",
+    "farm": 66,
+    "title": "L1320891鸿特规则",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1749368602",
+    "views": 15,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "o"
+    ],
+    "date": "2025-06-08 07:43:22",
+    "width": 1024,
+    "height": 972,
+    "url": "https://live.staticflickr.com/65535/54574585234_8e18bbac00_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "54574585234_8e18bbac00_b",
+    "extension": "jpg"
+}

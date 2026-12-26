@@ -1,0 +1,50 @@
+{
+    "id": 51889921121,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "48d0f7ce17",
+    "server": "65535",
+    "farm": 66,
+    "title": "Mt Shuksan from Mt Baker ski area",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1645228272",
+    "views": 585,
+    "tags": [
+        "mtbaker",
+        "washington",
+        "fog",
+        "mountain",
+        "snow",
+        "iphone"
+    ],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "4k",
+        "o"
+    ],
+    "date": "2022-02-18 23:51:12",
+    "width": 768,
+    "height": 1024,
+    "url": "https://live.staticflickr.com/65535/51889921121_48d0f7ce17_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "51889921121_48d0f7ce17_b",
+    "extension": "jpg"
+}

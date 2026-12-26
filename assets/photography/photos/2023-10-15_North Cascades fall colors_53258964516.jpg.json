@@ -1,0 +1,44 @@
+{
+    "id": 53258964516,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "37af8e418b",
+    "server": "65535",
+    "farm": 66,
+    "title": "North Cascades fall colors",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1697355376",
+    "views": 112,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "4k",
+        "5k",
+        "o"
+    ],
+    "date": "2023-10-15 07:36:16",
+    "width": 683,
+    "height": 1024,
+    "url": "https://live.staticflickr.com/65535/53258964516_37af8e418b_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "53258964516_37af8e418b_b",
+    "extension": "jpg"
+}

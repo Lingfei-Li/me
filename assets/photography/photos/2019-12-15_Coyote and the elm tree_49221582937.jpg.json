@@ -1,0 +1,52 @@
+{
+    "id": 49221582937,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "d190f70bf7",
+    "server": "65535",
+    "farm": 66,
+    "title": "Coyote and the elm tree",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "@Yosemite cook's meadow",
+    "dateupload": "1576400391",
+    "views": 1828,
+    "tags": [
+        "coyote",
+        "yosemite",
+        "landscape",
+        "wildlife",
+        "snow",
+        "winter",
+        "meadow",
+        "morning",
+        "fog"
+    ],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "o"
+    ],
+    "date": "2019-12-15 08:59:51",
+    "width": 1024,
+    "height": 1024,
+    "url": "https://live.staticflickr.com/65535/49221582937_d190f70bf7_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "49221582937_d190f70bf7_b",
+    "extension": "jpg"
+}

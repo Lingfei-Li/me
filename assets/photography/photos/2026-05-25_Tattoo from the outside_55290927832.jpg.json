@@ -1,0 +1,43 @@
+{
+    "id": 55290927832,
+    "owner": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "secret": "14d99077b4",
+    "server": "65535",
+    "farm": 66,
+    "title": "Tattoo from the outside",
+    "ispublic": 1,
+    "isfriend": 0,
+    "isfamily": 0,
+    "safe": 0,
+    "description": "",
+    "dateupload": "1779697148",
+    "views": 99,
+    "tags": [],
+    "media": "photo",
+    "media_status": "ready",
+    "upgrade_sizes": [
+        "h",
+        "k",
+        "3k",
+        "4k",
+        "o"
+    ],
+    "date": "2026-05-25 08:19:08",
+    "width": 1024,
+    "height": 680,
+    "url": "https://live.staticflickr.com/65535/55290927832_14d99077b4_b.jpg",
+    "label": "Large",
+    "user": {
+        "nsid": "116568492@N04",
+        "username": "L.L..",
+        "path_alias": "lilingfei"
+    },
+    "category": "flickr",
+    "subcategory": "user",
+    "filename": "55290927832_14d99077b4_b",
+    "extension": "jpg"
+}
