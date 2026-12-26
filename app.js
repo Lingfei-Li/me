@@ -222,5 +222,5 @@ function selectLens(lens) {
   for (const copy of angles) copy.hidden = copy.dataset.angle !== lens
 }
 for (const button of lenses) button.onclick = () => selectLens(button.dataset.lens)
-selectLens('people')
+selectLens('product')
 for (const group of document.querySelectorAll('.lenses')) group.hidden = false
