@@ -39,8 +39,7 @@
       </div>
       <div class="perspectives">
         <div class="lenses" role="group" aria-label="Work perspective" hidden>
-          <button data-lens="people" aria-pressed="true">People</button>
-          <button data-lens="product" aria-pressed="false">Product</button>
+          <button data-lens="product" aria-pressed="true">Product</button>
           <button data-lens="engineering" aria-pressed="false">Engineering</button>
         </div>
       </div>
@@ -54,19 +53,19 @@
             <ul aria-label="DoorDash New Verticals, building from scratch">
               <li><details>
                 <summary>Storefront</summary>
-                <p data-angle="people">I walk through the store’s workflow with merchants. The steps our design misses shape the next release.</p>
+                <p>I walk through the store’s workflow with merchants. The steps our design misses shape the next release.</p>
                 <p data-angle="product">Merchants run their own storefronts, from listing products to filling orders.</p>
                 <p data-angle="engineering">The storefront connects the merchant’s catalog, inventory and fulfillment systems.</p>
               </details></li>
               <li><details>
                 <summary>Merchant Agents</summary>
-                <p data-angle="people">A price looks wrong online. Where did it change?</p>
+                <p>A price looks wrong online. Where did it change?</p>
                 <p data-angle="product">I shipped agents for onboarding and pricing and inventory checks. Together with our audit tools, they save over 1,000 hours a year.</p>
                 <p data-angle="engineering">Language models help diagnose pricing and inventory issues. Vision models and vector search support catalog audits.</p>
               </details></li>
               <li><details>
                 <summary>Shipped Selection</summary>
-                <p data-angle="people">I pitched Shipped Selection, secured funding and saw it grow into a dedicated team.</p>
+                <p>I pitched Shipped Selection, secured funding and saw it grow into a dedicated team.</p>
                 <p data-angle="product">The average basket was three times the size of a regular order.</p>
                 <p data-angle="engineering">Which delivery estimates still hold when an item ships from farther away?</p>
               </details></li>
@@ -78,13 +77,13 @@
               <li>Merchant Fulfillment</li>
               <li><details>
                 <summary>Inventory Intelligence ML</summary>
-                <p data-angle="people">A shopper orders the last carton of milk. Will it still be there at pickup?</p>
+                <p>A shopper orders the last carton of milk. Will it still be there at pickup?</p>
                 <p data-angle="product">We predicted availability at picking time and tested the effect with holdout groups.</p>
                 <p data-angle="engineering">10 billion records, 500 million daily updates. We smoothed traffic spikes and filtered out small changes.</p>
               </details></li>
               <li><details>
                 <summary>Selection</summary>
-                <p data-angle="people">When a shopper can’t find an item, I check the catalog, availability and search.</p>
+                <p>When a shopper can’t find an item, I check the catalog, availability and search.</p>
                 <p data-angle="product">In 2025, better selection, availability predictions and discovery generated $71 million in incremental gross merchandise value.</p>
                 <p data-angle="engineering">We audited selection with vision models and vector search, then measured discovery with A/B tests and holdouts.</p>
               </details></li>
@@ -101,19 +100,19 @@
             <ul aria-label="AWS, building from scratch">
               <li><details>
                 <summary>Amazon-Oracle two-way sync</summary>
-                <p data-angle="people">Teams still using Oracle needed to share changes with colleagues already on Amazon’s platform.</p>
+                <p>Teams still using Oracle needed to share changes with colleagues already on Amazon’s platform.</p>
                 <p data-angle="product">A change in either catalog carried over to the other.</p>
                 <p data-angle="engineering">I led the two-way sync and designed event-sourced services and two-phase commit locking for Amazon’s platform.</p>
               </details></li>
               <li><details>
                 <summary>Fine-grained access control</summary>
-                <p data-angle="people">What should a partner see when they open a shared record?</p>
+                <p>What should a partner see when they open a shared record?</p>
                 <p data-angle="product">Teams could share catalog records with selected collaborators.</p>
                 <p data-angle="engineering">I built fine-grained access control for Amazon’s product lifecycle management platform.</p>
               </details></li>
               <li><details>
                 <summary>APLM APIs</summary>
-                <p data-angle="people">I start with the first API call a partner needs to make.</p>
+                <p>I start with the first API call a partner needs to make.</p>
                 <p data-angle="product">Partners could connect their tools directly to Amazon’s catalog.</p>
                 <p data-angle="engineering">I defined the external interface for Amazon’s product lifecycle management platform, covering over 50 APIs.</p>
               </details></li>
@@ -124,7 +123,7 @@
             <ul aria-label="AWS, scaling up">
               <li><details>
                 <summary>AWS and Lab126 migration</summary>
-                <p data-angle="people">I led the migration for 7,000 people across AWS and Lab126.</p>
+                <p>I led the migration for 7,000 people across AWS and Lab126.</p>
                 <p data-angle="product">Moving off third-party software saved $15 million a year in licensing fees.</p>
                 <p data-angle="engineering">We moved the catalog onto Amazon’s platform to integrate with internal systems.</p>
               </details></li>
@@ -135,12 +134,12 @@
         <article>
           <div class="byline"><h3>On my own time</h3>
             <div data-stage-note="build">
-            <p data-angle="people">I built xMusic around my own habits. Listeners taught me to make room for theirs.</p>
+            <p>Some of xMusic’s earliest listeners became longtime friends.</p>
             <p data-angle="product">A gesture-controlled music player for iOS.</p>
             <p data-angle="engineering">Playback gestures in Objective-C.</p>
             </div>
             <div data-stage-note="scale" hidden>
-              <p data-angle="people">Who needs to know when a patent changes?</p>
+              <p>Who needs to know when a patent changes?</p>
               <p data-angle="product">Which changes deserve an alert?</p>
               <p data-angle="engineering">Finding changes in patent histories.</p>
             </div>
@@ -148,15 +147,24 @@
           <div class="phase" data-stage="build">
             <h4>0 → 1</h4>
             <ul aria-label="On my own time, building from scratch">
-              <li>Codemon</li>
+              <li><details id="codemon">
+                <summary>Codemon</summary>
+                <p>I’d start a few coding agents in parallel, then keep switching tabs to see if any of them had finished. I built Codemon so I could get back to my own work.</p>
+                <p data-angle="product">A glance at the Mac menu bar tells me who’s still working and which replies I haven’t read. If three agents finish while I’m in the middle of something, I get one notification.</p>
+                <p data-angle="engineering">I wrote Codemon in Swift. It reads local session data from Codex, Claude Code and Antigravity and tracks two things separately for each session. Has the agent finished? Have I seen the reply?</p>
+                <p><a href="https://codemon.io/">codemon.io</a> · <a href="https://github.com/Lingfei-Li/Codemon">GitHub</a></p>
+              </details></li>
               <li>Kona Care</li>
               <li><a href="https://github.com/Lingfei-Li/Yeti">Yeti</a></li>
               <li>Under 21</li>
               <li><details id="xmusic">
                 <summary>xMusic</summary>
-                <p data-angle="people">Listeners kept asking for customization. Their App Store reviews convinced me to add wallpaper, font and text size controls.</p>
-                <p data-angle="product">In 2012, I kept bumping the screen while replaying English lessons on my iPad. I built xMusic so I could rewind with a gesture.</p>
-                <p data-angle="engineering">I replaced the Now Playing buttons with gestures in Objective-C.</p>
+                <p>Using the built-in iOS music player, I kept thinking about how much nicer it would be to control playback without looking at the screen. That became xMusic.</p>
+                <p>Listeners asked for ways to make the player their own, so I added custom wallpapers, fonts and text sizes. Some of my earliest customers became longtime friends.</p>
+                <p data-angle="product">I wanted to rewind a song without having to look down and aim for a button. A swipe felt more natural.</p>
+                <p data-angle="engineering">I wrote the player in Objective-C and replaced the buttons on the Now Playing screen with gestures.</p>
+                <p>I decided what to build, designed the interface, wrote the code, set the price and brought the app to market on my own.</p>
+                <p>xMusic ranked fifth on the App Store’s Top 10 Apps chart in China in June 2012 and sixth in July.</p>
                 <div class="xmusic-screenshots">
                   <img src="assets/archive/xmusic-player.png" width="650" height="490" loading="lazy" alt="xMusic playback and music library screens">
                   <img src="assets/archive/xmusic-gestures.png" width="650" height="480" loading="lazy" alt="xMusic playlist editor and gesture controls">
@@ -179,21 +187,11 @@
       <div class="team-label">
         <h2>How I lead</h2>
         <div class="lenses" role="group" aria-label="Leadership perspective" hidden>
-          <button data-lens="people" aria-pressed="true">People</button>
-          <button data-lens="product" aria-pressed="false">Product</button>
+          <button data-lens="product" aria-pressed="true">Product</button>
           <button data-lens="engineering" aria-pressed="false">Engineering</button>
         </div>
       </div>
       <div id="principles" aria-live="polite">
-        <div data-angle="people">
-          <h3>Engineers in the room</h3>
-          <p>I want engineers to hear the problem directly from the merchant. They ask questions I miss.</p>
-          <details>
-            <summary>Coaching and hiring</summary>
-            <p>I lead 28 people at DoorDash across the US and UK. At AWS, I built a team of 10, conducted over 300 interviews and coached five engineers through promotion.</p>
-            <p>In one-on-ones, I ask what someone wants to take on next and where I can help.</p>
-          </details>
-        </div>
         <div data-angle="product">
           <h3>One less step</h3>
           <p>We walk through a merchant’s daily routine and look for a step we can remove.</p>
@@ -208,6 +206,15 @@
           <details>
             <summary>Inventory at scale</summary>
             <p>At 500 million updates a day, small changes add up. I worked with ML engineers to decide which updates needed to go downstream.</p>
+          </details>
+        </div>
+        <div>
+          <h3>Engineers in the room</h3>
+          <p>I want engineers to hear the problem directly from the merchant. They ask questions I miss.</p>
+          <details>
+            <summary>Coaching and hiring</summary>
+            <p>I lead 28 people at DoorDash across the US and UK. At AWS, I built a team of 10, conducted over 300 interviews and coached five engineers through promotion.</p>
+            <p>In one-on-ones, I ask what someone wants to take on next and where I can help.</p>
           </details>
         </div>
       </div>
