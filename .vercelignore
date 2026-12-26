@@ -9,3 +9,4 @@ assets/lake.jpg
 .env*
 node_modules
 .DS_Store
+scripts/
