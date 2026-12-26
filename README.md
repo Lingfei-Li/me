@@ -2,8 +2,8 @@
 
 Open index.html in a browser. The page needs no build, fonts or external scripts.
 
-Edit index.html for projects, management notes, earlier work and social links.
-The work and team notes draw on the supplied résumé. Rednote needs a profile URL.
+Edit index.html for projects, management notes, earlier work, competitions and social links.
+The work and team notes draw on the supplied résumé.
 
 The monochrome layout uses tokens.css, base.css and style.css.
 The project lists and management disclosures work without JavaScript.

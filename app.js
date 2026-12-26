@@ -24,7 +24,6 @@ dialog.onclick = event => {
   }
 }
 
-menu.prepend(find('nav').cloneNode(true))
 menu.onclick = event => {
   if (event.target.closest('a')) dialog.close()
 }
