@@ -19,7 +19,6 @@
   <main>
     <div class="intro hero">
       <h1>Focus on people.<br>Solve meaningful problems.</h1>
-      <p>Life’s short. Have some fun.</p>
     </div>
 
     <section id="work">
@@ -47,27 +46,37 @@
         <article>
           <div class="byline"><h3>DoorDash</h3>
             <p>New Verticals</p>
+            <div data-stage-note="all">
+              <p data-angle="product">I led work to help shoppers find more of what’s in stock at local stores. Today I lead a team of 28 building tools for grocery and alcohol merchants to run their own online stores.</p>
+              <p data-angle="engineering">I owned the inventory and ML systems behind 500 million daily updates. Today I lead engineering for merchant storefronts and AI agents across the US and UK.</p>
+            </div>
+            <div data-stage-note="build" hidden>
+              <p data-angle="product">I work directly with merchants to decide what to build, from setting up an online store to finding out why a price looks wrong.</p>
+              <p data-angle="engineering">I lead Storefront engineering and shipped AI agents that help merchants get set up and troubleshoot pricing and inventory.</p>
+            </div>
+            <div data-stage-note="scale" hidden>
+              <p data-angle="product">I led work to expand selection, predict availability and help shoppers find items. Together, those changes generated $71M in incremental GMV in 2025.</p>
+              <p data-angle="engineering">I owned inventory systems spanning 10 billion records. I worked with ML engineers to smooth traffic spikes and decide which stock changes to send downstream.</p>
+            </div>
           </div>
           <div class="phase" data-stage="build">
             <h4>0 → 1</h4>
             <ul aria-label="DoorDash New Verticals, building from scratch">
               <li><details>
                 <summary>Storefront</summary>
-                <p>I walk through the store’s workflow with merchants. The steps our design misses shape the next release.</p>
-                <p data-angle="product">Merchants run their own storefronts, from listing products to filling orders.</p>
-                <p data-angle="engineering">The storefront connects the merchant’s catalog, inventory and fulfillment systems.</p>
+                <p data-angle="product">I walk through real orders with grocery and alcohol merchants. I use the steps we missed to decide with Product and Design what to ship next.</p>
+                <p data-angle="engineering">I lead engineering across the order flow, from the catalog a shopper browses to the inventory and fulfillment systems the store relies on.</p>
               </details></li>
               <li><details>
                 <summary>Merchant Agents</summary>
                 <p>A price looks wrong online. Where did it change?</p>
-                <p data-angle="product">I shipped agents for onboarding and pricing and inventory checks. Together with our audit tools, they save over 1,000 hours a year.</p>
-                <p data-angle="engineering">Language models help diagnose pricing and inventory issues. Vision models and vector search support catalog audits.</p>
+                <p data-angle="product">I proposed and shipped agents for onboarding and for investigating price and stock discrepancies. Together with our catalog audit tools, they save over 1,000 hours a year.</p>
+                <p data-angle="engineering">I used language models to guide merchants through onboarding and diagnose pricing and inventory issues. For catalog audits, I paired vision-language models with vector search.</p>
               </details></li>
               <li><details>
                 <summary>Shipped Selection</summary>
-                <p>I pitched Shipped Selection, secured funding and saw it grow into a dedicated team.</p>
-                <p data-angle="product">The average basket was three times the size of a regular order.</p>
-                <p data-angle="engineering">Which delivery estimates still hold when an item ships from farther away?</p>
+                <p data-angle="product">I proposed Shipped Selection and secured funding from DoorDash’s CEO. The initiative grew into a dedicated team. The average basket was three times the size of a regular order.</p>
+                <p data-angle="engineering">I started Shipped Selection. Shipping from farther away raised a question about delivery estimates. Which promises could we still keep?</p>
               </details></li>
             </ul>
           </div>
@@ -78,14 +87,14 @@
               <li><details>
                 <summary>Inventory Intelligence ML</summary>
                 <p>A shopper orders the last carton of milk. Will it still be there at pickup?</p>
-                <p data-angle="product">We predicted availability at picking time and tested the effect with holdout groups.</p>
-                <p data-angle="engineering">10 billion records, 500 million daily updates. We smoothed traffic spikes and filtered out small changes.</p>
+                <p data-angle="product">I helped set the ML roadmap and worked with Data Science to test whether predicting stock at picking time improved the shopping experience. We kept a holdout group for comparison.</p>
+                <p data-angle="engineering">I owned the inventory pipeline for 10 billion records. To handle 500 million updates a day, I worked with ML engineers to smooth bursts of traffic and set thresholds for which changes to send downstream.</p>
               </details></li>
               <li><details>
                 <summary>Selection</summary>
                 <p>When a shopper can’t find an item, I check the catalog, availability and search.</p>
-                <p data-angle="product">In 2025, better selection, availability predictions and discovery generated $71 million in incremental gross merchandise value.</p>
-                <p data-angle="engineering">We audited selection with vision models and vector search, then measured discovery with A/B tests and holdouts.</p>
+                <p data-angle="product">I led the work to expand the assortment, predict availability and make items easier to find. Together those changes generated $71 million in incremental gross merchandise value in 2025.</p>
+                <p data-angle="engineering">I shipped catalog audit tools that used vision-language models and vector search. I worked with Data Science on A/B tests and holdouts to measure the impact of changes to selection.</p>
               </details></li>
               <li>Integration</li>
             </ul>
@@ -94,27 +103,32 @@
         <article>
           <div class="byline"><h3>AWS</h3>
             <p>Data Center Infrastructure</p>
+            <div data-stage-note="build">
+              <p data-angle="product">I helped teams on Oracle and Amazon’s new catalog keep working together during the transition.</p>
+              <p data-angle="engineering">I defined 50+ external APIs and designed and built fine-grained access control for Amazon’s catalog.</p>
+            </div>
+            <div data-stage-note="scale" hidden>
+              <p data-angle="product">I led a migration for 7,000 users that saved $15M a year in licensing fees.</p>
+              <p data-angle="engineering">I led the move to Amazon’s own catalog so AWS and Lab126 could integrate it with internal systems.</p>
+            </div>
           </div>
           <div class="phase" data-stage="build">
             <h4>0 → 1</h4>
             <ul aria-label="AWS, building from scratch">
               <li><details>
                 <summary>Amazon-Oracle two-way sync</summary>
-                <p>Teams still using Oracle needed to share changes with colleagues already on Amazon’s platform.</p>
-                <p data-angle="product">A change in either catalog carried over to the other.</p>
-                <p data-angle="engineering">I led the two-way sync and designed event-sourced services and two-phase commit locking for Amazon’s platform.</p>
+                <p data-angle="product">I led development of two-way sync so teams could keep editing the catalog they knew while their partners migrated.</p>
+                <p data-angle="engineering">I led development of the sync between Oracle and Amazon’s product lifecycle management platform. I also designed the platform’s event-sourced services and two-phase commit locking mechanism.</p>
               </details></li>
               <li><details>
                 <summary>Fine-grained access control</summary>
-                <p>What should a partner see when they open a shared record?</p>
-                <p data-angle="product">Teams could share catalog records with selected collaborators.</p>
-                <p data-angle="engineering">I built fine-grained access control for Amazon’s product lifecycle management platform.</p>
+                <p data-angle="product">I made it possible for teams to share selected catalog records with external partners.</p>
+                <p data-angle="engineering">I designed and built the permissions system that determines which catalog records each collaborator can access.</p>
               </details></li>
               <li><details>
                 <summary>APLM APIs</summary>
-                <p>I start with the first API call a partner needs to make.</p>
-                <p data-angle="product">Partners could connect their tools directly to Amazon’s catalog.</p>
-                <p data-angle="engineering">I defined the external interface for Amazon’s product lifecycle management platform, covering over 50 APIs.</p>
+                <p data-angle="product">I started with the first call a partner needed to make and defined how their tools would connect to Amazon’s catalog.</p>
+                <p data-angle="engineering">I wrote the full external specification for Amazon’s product lifecycle management platform. It covered more than 50 APIs and was endorsed by two senior principal engineers.</p>
               </details></li>
             </ul>
           </div>
@@ -123,9 +137,8 @@
             <ul aria-label="AWS, scaling up">
               <li><details>
                 <summary>AWS and Lab126 migration</summary>
-                <p>I led the migration for 7,000 people across AWS and Lab126.</p>
-                <p data-angle="product">Moving off third-party software saved $15 million a year in licensing fees.</p>
-                <p data-angle="engineering">We moved the catalog onto Amazon’s platform to integrate with internal systems.</p>
+                <p data-angle="product">I led the move from third-party software to Amazon’s own platform for 7,000 people across AWS and Lab126. It saved $15 million a year in licensing fees.</p>
+                <p data-angle="engineering">I led the migration to Amazon’s catalog platform. I also led the two-way sync that let teams keep editing records in Oracle during the transition.</p>
               </details></li>
               <li>Search System</li>
             </ul>
@@ -134,14 +147,12 @@
         <article>
           <div class="byline"><h3>On my own time</h3>
             <div data-stage-note="build">
-            <p>Some of xMusic’s earliest listeners became longtime friends.</p>
-            <p data-angle="product">A gesture-controlled music player for iOS.</p>
-            <p data-angle="engineering">Playback gestures in Objective-C.</p>
+              <p data-angle="product">I designed, priced and marketed xMusic myself. It reached fifth place on China’s App Store chart.</p>
+              <p data-angle="engineering">I wrote xMusic’s gesture controls in Objective-C and Codemon’s session monitor in Swift.</p>
             </div>
             <div data-stage-note="scale" hidden>
-              <p>Who needs to know when a patent changes?</p>
-              <p data-angle="product">Which changes deserve an alert?</p>
-              <p data-angle="engineering">Finding changes in patent histories.</p>
+              <p data-angle="product">I built a patent tracker to help people decide which changes needed attention.</p>
+              <p data-angle="engineering">I built a way to follow changes across a patent’s history.</p>
             </div>
           </div>
           <div class="phase" data-stage="build">
@@ -150,8 +161,8 @@
               <li><details id="codemon">
                 <summary>Codemon</summary>
                 <p>I’d start a few coding agents in parallel, then keep switching tabs to see if any of them had finished. I built Codemon so I could get back to my own work.</p>
-                <p data-angle="product">A glance at the Mac menu bar tells me who’s still working and which replies I haven’t read. If three agents finish while I’m in the middle of something, I get one notification.</p>
-                <p data-angle="engineering">I wrote Codemon in Swift. It reads local session data from Codex, Claude Code and Antigravity and tracks two things separately for each session. Has the agent finished? Have I seen the reply?</p>
+                <p data-angle="product">I combined replies into one notification that updates as agents finish. If I miss a reply, Codemon reminds me five minutes later.</p>
+                <p data-angle="engineering">I wrote a Swift app that reads local session data from Codex, Claude Code and Antigravity. I track completion and read status separately so a finished session stays visible until I’ve seen the reply.</p>
                 <p><a href="https://codemon.io/">codemon.io</a> · <a href="https://github.com/Lingfei-Li/Codemon">GitHub</a></p>
               </details></li>
               <li>Kona Care</li>
@@ -160,10 +171,9 @@
               <li><details id="xmusic">
                 <summary>xMusic</summary>
                 <p>Using the built-in iOS music player, I kept thinking about how much nicer it would be to control playback without looking at the screen. That became xMusic.</p>
-                <p>Listeners asked for ways to make the player their own, so I added custom wallpapers, fonts and text sizes. Some of my earliest customers became longtime friends.</p>
-                <p data-angle="product">I wanted to rewind a song without having to look down and aim for a button. A swipe felt more natural.</p>
-                <p data-angle="engineering">I wrote the player in Objective-C and replaced the buttons on the Now Playing screen with gestures.</p>
-                <p>I decided what to build, designed the interface, wrote the code, set the price and brought the app to market on my own.</p>
+                <p>Some of my earliest customers became longtime friends.</p>
+                <p data-angle="product">I designed the gestures, set the price and marketed the app myself. When listeners asked for more control over the look of the player, I added custom wallpapers, fonts and text sizes.</p>
+                <p data-angle="engineering">I wrote the iOS app in Objective-C. I replaced buttons on the Now Playing screen with gestures so listeners could rewind a passage without looking down.</p>
                 <p>xMusic ranked fifth on the App Store’s Top 10 Apps chart in China in June 2012 and sixth in July.</p>
                 <div class="xmusic-screenshots">
                   <img src="assets/archive/xmusic-player.png" width="650" height="490" loading="lazy" alt="xMusic playback and music library screens">
@@ -193,19 +203,19 @@
       </div>
       <div id="principles" aria-live="polite">
         <div data-angle="product">
-          <h3>One less step</h3>
-          <p>We walk through a merchant’s daily routine and look for a step we can remove.</p>
+          <h3>Finding the right problem</h3>
+          <p>I ask merchants to walk me through a real order. I pay attention to the steps they’ve had to invent for themselves.</p>
           <details>
             <summary>Testing the fix</summary>
-            <p>A missing item could be a catalog gap, a bad stock prediction or a search issue. We test each explanation with product and data science.</p>
+            <p>A missing item could be a catalog gap, a bad stock prediction or a search issue. I work with Product and Data Science to isolate the cause and test the fix against a holdout group.</p>
           </details>
         </div>
         <div data-angle="engineering">
           <h3>I still ship code.</h3>
-          <p>I work in the same codebase as my team. It changes what I ask them to build.</p>
+          <p>I work in the same codebase as my team. I’ve merged 258 pull requests at DoorDash in 2026 so far. Most of those changes went to production.</p>
           <details>
             <summary>Inventory at scale</summary>
-            <p>At 500 million updates a day, small changes add up. I worked with ML engineers to decide which updates needed to go downstream.</p>
+            <p>I worked with ML engineers on a trade-off. Sending every small stock change downstream put pressure on busy partitions. Filtering too much could leave shoppers with stale information. We set thresholds for incremental updates and smoothed traffic spikes.</p>
           </details>
         </div>
         <div>

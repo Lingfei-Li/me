@@ -84,22 +84,29 @@ function illustration(button) {
   const single = button.dataset.view === 'build'
   const styles = getComputedStyle(canvas)
   const ink = styles.getPropertyValue('--color-ink')
-  const [top, left, right, grid] = ['top','left','right','grid'].map(
+  const [top, shadow, grid] = ['top','right','grid'].map(
     name => styles.getPropertyValue('--cube-' + name)
   )
+  // Fixed light from above, left and slightly in front of the viewer.
+  function shade(normalX, normalDepth) {
+    const light = Math.max(0, -.54 * normalX + .43 * normalDepth)
+    return `color-mix(in srgb, ${top} ${light * 100}%, ${shadow})`
+  }
   const blocks = []
   for (let z = 0; z < 4; z++)
     for (let x = -2; x <= 2; x++)
       for (let y = -2; y <= 2; y++) blocks.push([x,y,z])
 
-  function draw(progress, yaw, tilt) {
+  function draw(progress, yaw, tilt, lens) {
     ctx.clearRect(0,0,300,300)
     // Stay in the same octant so the same three faces remain visible.
-    const angle = Math.PI / 4 - yaw * .66
-    const elevation = Math.PI / 6 - tilt * .31
+    const angle = Math.PI / 4 - yaw * .66 * (1 - Math.abs(lens)) + lens * .52
+    const elevation = Math.PI / 6 + tilt * .31
     const vertical = Math.cos(elevation), recede = Math.sin(elevation)
     const center = single ? 1.85 : (3 * (1 + progress*.14) + .89) / 2
     const c = Math.cos(angle), s = Math.sin(angle)
+    const left = shade(-s, c)
+    const right = shade(c, s)
     const unit = 34
     const depth = (x,y) => x*s + y*c
     function path(points, fill, stroke, width) {
@@ -144,8 +151,9 @@ function illustration(button) {
     }
   }
 
-  const current = [0, 0, 0]
-  const target = [0, 0, 0]
+  const current = [0, 0, 0, 0]
+  const target = [0, 0, 0, 0]
+  let restingAngle = 0
   let frame = null, lastTime = 0, hover = false
   function step(now) {
     const blend = reduced.matches ? 1 : 1 - Math.exp(-Math.max(1, now - lastTime) / 75)
@@ -158,7 +166,9 @@ function illustration(button) {
     draw(...current)
     if (current.some((v,i) => v !== target[i])) frame = requestAnimationFrame(step)
   }
-  function update() {
+  function update(lens) {
+    if (lens !== undefined) restingAngle = lens
+    target[3] = hover ? 0 : restingAngle
     target[0] = button.getAttribute('aria-pressed') === 'true' ? 1 : hover ? .52 : 0
     if (frame === null) {
       lastTime = performance.now()
@@ -195,7 +205,8 @@ function filterWork(selected) {
     group.hidden = phases.every(phase => phase.hidden)
   }
   for (const note of workList.querySelectorAll('[data-stage-note]')) {
-    note.hidden = note.dataset.stageNote !== (selected || 'build')
+    const overview = note.parentElement.querySelector('[data-stage-note="all"]')
+    note.hidden = note.dataset.stageNote !== (selected || (overview ? 'all' : 'build'))
   }
   workList.classList.toggle('focused', !!selected)
   reset.hidden = !selected
@@ -213,14 +224,35 @@ reset.onclick = () => {
   filterWork(null)
 }
 
-// Work and leadership share a perspective. Changing it keeps the stage and
-// open case studies intact, so the same decision can be read three ways.
+// Preview the geometry without switching the text until activation.
 const lenses = document.querySelectorAll('[data-lens]')
 const angles = document.querySelectorAll('[data-angle]')
+let pinnedLens
+function previewLens(lens = pinnedLens) {
+  const direction = lens === 'product' ? -1 : lens === 'engineering' ? 1 : 0
+  for (const update of refresh) update(direction)
+}
 function selectLens(lens) {
   for (const button of lenses) button.setAttribute('aria-pressed', button.dataset.lens === lens)
   for (const copy of angles) copy.hidden = copy.dataset.angle !== lens
 }
-for (const button of lenses) button.onclick = () => selectLens(button.dataset.lens)
+for (const button of lenses) {
+  const lens = button.dataset.lens
+  button.onpointerenter = event => {
+    if (event.pointerType !== 'touch') previewLens(lens)
+  }
+  button.onpointerleave = button.onpointercancel = () => previewLens()
+  button.onfocus = () => {
+    if (button.matches(':focus-visible')) previewLens(lens)
+  }
+  button.onblur = () => {
+    if (!document.querySelector('[data-lens]:hover')) previewLens()
+  }
+  button.onclick = () => {
+    pinnedLens = lens
+    selectLens(lens)
+    previewLens()
+  }
+}
 selectLens('product')
 for (const group of document.querySelectorAll('.lenses')) group.hidden = false
