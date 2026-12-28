@@ -256,7 +256,8 @@ for (const [index, group] of [...workList.children].entries()) {
   narrowWork.addEventListener('change', layout)
   window.addEventListener('hashchange', revealProject)
   layout()
-  if (group.querySelector('details:target')) requestAnimationFrame(revealProject)
+  // The browser may resolve the initial fragment after deferred scripts run.
+  if (location.hash) window.addEventListener('load', revealProject, { once: true })
 }
 
 // Preview the geometry without switching the text until activation.
