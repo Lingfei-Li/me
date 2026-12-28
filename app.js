@@ -267,10 +267,10 @@ function previewLens(lens = pinnedLens) {
   const direction = lens === 'product' ? -1 : lens === 'engineering' ? 1 : 0
   for (const update of refresh) update(direction)
 }
-// Work and leadership have independent summaries. Project details stay intact.
+// Only the work summaries change with the selected perspective.
 for (const group of document.querySelectorAll('.lenses')) {
   const buttons = group.querySelectorAll('[data-lens]')
-  const summaries = group.closest('section').querySelectorAll('.byline [data-angle], #principles > [data-angle]')
+  const summaries = group.closest('section').querySelectorAll('.byline [data-angle]')
   function selectLens(lens) {
     for (const button of buttons) button.setAttribute('aria-pressed', button.dataset.lens === lens)
     for (const copy of summaries) copy.hidden = copy.dataset.angle !== lens

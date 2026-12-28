@@ -280,37 +280,33 @@
     </section>
 
     <section id="management">
-      <div class="team-label">
-        <h2>How I lead</h2>
-        <div class="lenses" role="group" aria-label="Leadership perspective" hidden>
-          <button data-lens="product" aria-pressed="true">Product</button>
-          <button data-lens="engineering" aria-pressed="false">Engineering</button>
-        </div>
-      </div>
-      <div id="principles" aria-live="polite">
-        <div data-angle="product">
-          <h3>Finding the right problem</h3>
-          <p>I ask merchants to walk me through a real order. I pay attention to the steps they’ve had to invent for themselves.</p>
-          <details>
-            <summary>Testing the fix</summary>
-            <p>A missing item could be a catalog gap, a bad stock prediction or a search issue. I work with Product and Data Science to isolate the cause and test the fix against a holdout group.</p>
-          </details>
-        </div>
-        <div data-angle="engineering">
-          <h3>I still ship code.</h3>
-          <p>I work in the same codebase as my team. I’ve merged 258 pull requests at DoorDash in 2026 so far. Most of those changes went to production.</p>
-          <details>
-            <summary>Inventory at scale</summary>
-            <p>I worked with ML engineers on a trade-off. Sending every small stock change downstream put pressure on busy partitions. Filtering too much could leave shoppers with stale information. We set thresholds for incremental updates and smoothed traffic spikes.</p>
-          </details>
-        </div>
+      <h2>How I lead</h2>
+      <div id="principles">
         <div>
-          <h3>Engineers in the room</h3>
-          <p>I want engineers to hear the problem directly from the merchant. They ask questions I miss.</p>
+          <h3>I’m a player-coach.</h3>
+          <p>At DoorDash, I lead 28 people across the US and UK, including engineering managers, staff engineers and senior engineers. I still ship code alongside them. I want to know the system well enough to ask a good question and leave enough room for the answer to surprise me.</p>
+          <p>I value ownership, humility, curiosity and integrity. I learn the most about a team by watching what happens when someone challenges a decision, especially one I made.</p>
           <details>
-            <summary>Coaching and hiring</summary>
-            <p>I lead 28 people at DoorDash across the US and UK. At AWS, I built a team of 10, conducted over 300 interviews and coached five engineers through promotion.</p>
-            <p>In one-on-ones, I ask what someone wants to take on next and where I can help.</p>
+            <summary>Who gets to change the design?</summary>
+            <p>At AWS, several engineers senior to me wanted each microservice to handle its own search. I thought one search service could do a better job across the entire supply chain. I wrote up the trade-offs and built a prototype. The team adopted it, and that design still powers search across Amazon PLM.</p>
+            <p>Today I’m often the senior person in the room. I want an engineer who disagrees with me to have the same opportunity I had, including the time to build the alternative.</p>
+          </details>
+          <details>
+            <summary>How do we know we solved the problem?</summary>
+            <p>When a merchant walks us through an order, I listen for the step they’ve invented to get around something our software makes difficult. I bring engineers along because they often spot something I miss.</p>
+            <p>That workaround gives us a useful test after we ship. The next time the merchant fills an order, can they skip that step?</p>
+          </details>
+          <details>
+            <summary>When do I step in?</summary>
+            <p>I’m an ENTJ. My instinct is to make a call and get moving. If two teams are stuck on competing priorities, I’ll make the trade-off and explain it. If an engineer brings me a difficult design decision, I’ll ask them to walk me through their reasoning before I offer mine.</p>
+            <p>When a commitment is at risk, I’d rather hear a false alarm than a late surprise. I’m responsible for telling the people counting on us what changed, including where my own judgment was off.</p>
+          </details>
+          <details>
+            <summary>How do I help people grow?</summary>
+            <p>As a coach, I ask what work gives someone energy and what they’d like to get better at. As a manager, I look for a customer problem that draws on their strengths and stretches them in that direction.</p>
+            <p>Take an engineer who loves distributed systems and wants more say in product decisions. As a leader, I’d ask them to work with merchants to reduce orders for items that are already sold out. As a technical peer, I’d help them weigh faster inventory updates against the load on our systems. The design would be theirs.</p>
+            <p>The engineer gets to see how their design affects real orders. As more people learn to carry a customer problem from the first conversation through launch, the team can take on more of the business without waiting on me for every decision.</p>
+            <p>At AWS, I built a team of 10 and coached five engineers through promotion.</p>
           </details>
         </div>
       </div>
@@ -446,6 +442,12 @@
         <p>If I walked you through an ordinary Tuesday, could you tell what I care about?</p>
         <p>I keep learning because I want the freedom to choose how I spend my days. I hope you’d see what I’ve chosen. A hard problem I keep coming back to. Time for things I do for the sheer joy of it. A promise someone else can count on.</p>
         <p><a href="philosophy.html">Read the full essay →</a></p>
+        <p>I know what I meant to do. What did it feel like to be on the other side?</p>
+        <p>
+          <a href="philosophy.html#christmas-eve">Every five minutes, on Christmas Eve</a><br>
+          <a href="philosophy.html#delegation">My biggest mistake as a new manager</a><br>
+          <a href="philosophy.html#feedback">I thought “intractable” meant courageous</a>
+        </p>
       </div>
     </section>
 
