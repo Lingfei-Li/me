@@ -150,6 +150,7 @@ input { width: 100%; accent-color: var(--color-ink); margin: 16px 0 }
 .merchant figcaption { margin-top: 6px; font-size: .875rem; color: var(--color-ink) }
 .xmusic-screenshots { display: grid; gap: 8px; margin-top: 16px }
 .xmusic-screenshots img { display: block; width: 100%; height: auto; filter: grayscale(1) }
+.xmusic-screenshots img:hover { filter: none }
 .projects details[open] summary { font-weight: 500 }
 #earlier p { font-size: 1rem; color: var(--color-muted); margin-top: 8px }
 .projects.focused article { grid-template-columns: 26% minmax(0, 1fr) }
