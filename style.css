@@ -143,6 +143,11 @@ input { width: 100%; accent-color: var(--color-ink); margin: 16px 0 }
 .projects li { color: var(--color-muted); padding-block: 12px }
 .projects summary { font: inherit; min-height: 0; gap: 12px; color: var(--color-ink) }
 .projects details p { margin-top: 12px }
+.merchant { margin: 20px 0 0 }
+.merchant img { width: 100%; filter: grayscale(1); cursor: zoom-in; border: 1px solid var(--color-rule) }
+#inventory .merchant img { filter: none }
+.merchant a:is(:hover, :focus-visible) img { filter: none }
+.merchant figcaption { margin-top: 6px; font-size: .875rem; color: var(--color-ink) }
 .xmusic-screenshots { display: grid; gap: 8px; margin-top: 16px }
 .xmusic-screenshots img { display: block; width: 100%; height: auto; filter: grayscale(1) }
 .projects details[open] summary { font-weight: 500 }
