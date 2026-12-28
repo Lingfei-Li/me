@@ -68,19 +68,19 @@
             <ul aria-label="DoorDash New Verticals, building from scratch">
               <li><details>
                 <summary>Storefront</summary>
-                <p data-angle="product">I walk through real orders with grocery and alcohol merchants. I use the steps we missed to decide with Product and Design what to ship next.</p>
-                <p data-angle="engineering">I lead engineering across the order flow, from the catalog a shopper browses to the inventory and fulfillment systems the store relies on.</p>
+                <p>I walk through real orders with grocery and alcohol merchants. I use the steps we missed to decide with Product and Design what to ship next.</p>
+                <p>I lead engineering across the order flow, from the catalog a shopper browses to the inventory and fulfillment systems the store relies on.</p>
               </details></li>
               <li><details>
                 <summary>Merchant Agents</summary>
                 <p>A price looks wrong online. Where did it change?</p>
-                <p data-angle="product">I proposed and shipped agents for onboarding and for investigating price and stock discrepancies. Together with our catalog audit tools, they save over 1,000 hours a year.</p>
-                <p data-angle="engineering">I used language models to guide merchants through onboarding and diagnose pricing and inventory issues. For catalog audits, I paired vision-language models with vector search.</p>
+                <p>I proposed and shipped agents for onboarding and for investigating price and stock discrepancies. Together with our catalog audit tools, they save over 1,000 hours a year.</p>
+                <p>I used language models to guide merchants through onboarding and diagnose pricing and inventory issues. For catalog audits, I paired vision-language models with vector search.</p>
               </details></li>
               <li><details>
                 <summary>Shipped Selection</summary>
-                <p data-angle="product">I proposed Shipped Selection and secured funding from DoorDash’s CEO. The initiative grew into a dedicated team. The average basket was three times the size of a regular order.</p>
-                <p data-angle="engineering">I started Shipped Selection. Shipping from farther away raised a question about delivery estimates. Which promises could we still keep?</p>
+                <p>I proposed Shipped Selection and secured funding from DoorDash’s CEO. The initiative grew into a dedicated team. The average basket was three times the size of a regular order.</p>
+                <p>Shipping from farther away raised a question. Which delivery estimates could we still promise?</p>
               </details></li>
             </ul>
           </div>
@@ -91,14 +91,14 @@
               <li><details>
                 <summary>Inventory Intelligence ML</summary>
                 <p>A shopper orders the last carton of milk. Will it still be there at pickup?</p>
-                <p data-angle="product">I helped set the ML roadmap and worked with Data Science to test whether predicting stock at picking time improved the shopping experience. We kept a holdout group for comparison.</p>
-                <p data-angle="engineering">I owned the inventory pipeline for 10 billion records. To handle 500 million updates a day, I worked with ML engineers to smooth bursts of traffic and set thresholds for which changes to send downstream.</p>
+                <p>I helped set the ML roadmap and worked with Data Science to test whether predicting stock at picking time improved the shopping experience. We kept a holdout group for comparison.</p>
+                <p>I owned the inventory pipeline for 10 billion records. To handle 500 million updates a day, I worked with ML engineers to smooth bursts of traffic and set thresholds for which changes to send downstream.</p>
               </details></li>
               <li><details>
                 <summary>Selection</summary>
                 <p>When a shopper can’t find an item, I check the catalog, availability and search.</p>
-                <p data-angle="product">I led the work to expand the assortment, predict availability and make items easier to find. Together those changes generated $71 million in incremental gross merchandise value in 2025.</p>
-                <p data-angle="engineering">I shipped catalog audit tools that used vision-language models and vector search. I worked with Data Science on A/B tests and holdouts to measure the impact of changes to selection.</p>
+                <p>I led the work to expand the assortment, predict availability and make items easier to find. Together those changes generated $71 million in incremental gross merchandise value in 2025.</p>
+                <p>I shipped catalog audit tools that used vision-language models and vector search. I worked with Data Science on A/B tests and holdouts to measure the impact of changes to selection.</p>
               </details></li>
               <li>Integration</li>
             </ul>
@@ -107,13 +107,17 @@
         <article>
           <div class="byline"><h3>AWS</h3>
             <p>Data Center Infrastructure</p>
-            <div data-stage-note="build">
-              <p data-angle="product">I helped teams on Oracle and Amazon’s new catalog keep working together during the transition.</p>
-              <p data-angle="engineering">I defined 50+ external APIs and designed and built fine-grained access control for Amazon’s catalog.</p>
+            <div data-stage-note="all">
+              <p data-angle="product">I led the team building a shared catalog where AWS infrastructure teams and external partners could manage product data together. Moving 7,000 AWS and Lab126 users to our platform saved $15M a year in licensing fees.</p>
+              <p data-angle="engineering">I designed the event-sourced architecture behind Amazon’s product lifecycle management platform. I later led the migration of 7,000 AWS and Lab126 users to that platform, saving $15M a year in licensing fees.</p>
+            </div>
+            <div data-stage-note="build" hidden>
+              <p data-angle="product">AWS teams needed to share individual records without opening up the entire catalog. I designed the access controls and defined the APIs that let partners work with those records in their own tools.</p>
+              <p data-angle="engineering">I designed Amazon PLM’s event-sourced microservices and two-phase commit locking mechanism, built fine-grained access control and defined all 50+ external APIs.</p>
             </div>
             <div data-stage-note="scale" hidden>
-              <p data-angle="product">I led a migration for 7,000 users that saved $15M a year in licensing fees.</p>
-              <p data-angle="engineering">I led the move to Amazon’s own catalog so AWS and Lab126 could integrate it with internal systems.</p>
+              <p data-angle="product">I led the move to Amazon’s platform for 7,000 people. By keeping both catalogs in sync, we let teams switch at their own pace without losing edits from colleagues still using Oracle.</p>
+              <p data-angle="engineering">I led a team of 10 engineers and oversaw the migration of 7,000 users across AWS and Lab126. The two-way sync I led let teams keep working in Oracle while their partners moved to Amazon’s platform.</p>
             </div>
           </div>
           <div class="phase" data-stage="build">
@@ -121,18 +125,17 @@
             <ul aria-label="AWS, building from scratch">
               <li><details>
                 <summary>Amazon-Oracle two-way sync</summary>
-                <p data-angle="product">I led development of two-way sync so teams could keep editing the catalog they knew while their partners migrated.</p>
-                <p data-angle="engineering">I led development of the sync between Oracle and Amazon’s product lifecycle management platform. I also designed the platform’s event-sourced services and two-phase commit locking mechanism.</p>
+                <p>Teams needed to keep editing their catalog in Oracle while their partners moved to Amazon’s platform.</p>
+                <p>I led development of two-way sync between the two catalogs. I also designed the platform’s event-sourced services and two-phase commit locking mechanism.</p>
               </details></li>
               <li><details>
                 <summary>Fine-grained access control</summary>
-                <p data-angle="product">I made it possible for teams to share selected catalog records with external partners.</p>
-                <p data-angle="engineering">I designed and built the permissions system that determines which catalog records each collaborator can access.</p>
+                <p>I designed and built the permissions system that lets teams choose which catalog records each external partner can access.</p>
               </details></li>
               <li><details>
                 <summary>APLM APIs</summary>
-                <p data-angle="product">I started with the first call a partner needed to make and defined how their tools would connect to Amazon’s catalog.</p>
-                <p data-angle="engineering">I wrote the full external specification for Amazon’s product lifecycle management platform. It covered more than 50 APIs and was endorsed by two senior principal engineers.</p>
+                <p>I started with the first call a partner needed to make and defined how their tools would connect to Amazon’s catalog.</p>
+                <p>I wrote the full external specification for Amazon’s product lifecycle management platform. It covered more than 50 APIs and was endorsed by two senior principal engineers.</p>
               </details></li>
             </ul>
           </div>
@@ -141,8 +144,8 @@
             <ul aria-label="AWS, scaling up">
               <li><details>
                 <summary>AWS and Lab126 migration</summary>
-                <p data-angle="product">I led the move from third-party software to Amazon’s own platform for 7,000 people across AWS and Lab126. It saved $15 million a year in licensing fees.</p>
-                <p data-angle="engineering">I led the migration to Amazon’s catalog platform. I also led the two-way sync that let teams keep editing records in Oracle during the transition.</p>
+                <p>I led the move from third-party software to Amazon’s own platform for 7,000 people across AWS and Lab126. It saved $15 million a year in licensing fees.</p>
+                <p>The two-way sync I led let teams keep editing records in Oracle during the transition.</p>
               </details></li>
               <li>Search System</li>
             </ul>
@@ -152,11 +155,11 @@
           <div class="byline"><h3>On my own time</h3>
             <div data-stage-note="build">
               <p data-angle="product">I designed, priced and marketed xMusic myself. It reached fifth place on China’s App Store chart.</p>
-              <p data-angle="engineering">I wrote xMusic’s gesture controls in Objective-C and Codemon’s session monitor in Swift.</p>
+              <p data-angle="engineering">I built both sides of Yeti’s ski ticket marketplace and designed the locking system behind checkout. We grew to US$2 million in annual sales without overselling a single ticket.</p>
             </div>
             <div data-stage-note="scale" hidden>
-              <p data-angle="product">I built a patent tracker to help people decide which changes needed attention.</p>
-              <p data-angle="engineering">I built a way to follow changes across a patent’s history.</p>
+              <p data-angle="product">I led the design of Keyi’s case tracking system to give clients more time to act on patent office notices.</p>
+              <p data-angle="engineering">I led the design and delivery of Keyi’s patent tracking system. We used publish–subscribe messaging to keep case records and client notifications in sync across 500,000 legal notices a year.</p>
             </div>
           </div>
           <div class="phase" data-stage="build">
@@ -165,19 +168,32 @@
               <li><details id="codemon">
                 <summary>Codemon</summary>
                 <p>I’d start a few coding agents in parallel, then keep switching tabs to see if any of them had finished. I built Codemon so I could get back to my own work.</p>
-                <p data-angle="product">I combined replies into one notification that updates as agents finish. If I miss a reply, Codemon reminds me five minutes later.</p>
-                <p data-angle="engineering">I wrote a Swift app that reads local session data from Codex, Claude Code and Antigravity. I track completion and read status separately so a finished session stays visible until I’ve seen the reply.</p>
+                <p>I combined replies into one notification that updates as agents finish. If I miss a reply, Codemon reminds me five minutes later.</p>
+                <p>I wrote a Swift app that reads local session data from Codex, Claude Code and Antigravity. I track completion and read status separately so a finished session stays visible until I’ve seen the reply.</p>
                 <p><a href="https://codemon.io/">codemon.io</a> · <a href="https://github.com/Lingfei-Li/Codemon">GitHub</a></p>
               </details></li>
               <li>Kona Care</li>
-              <li><a href="https://github.com/Lingfei-Li/Yeti">Yeti</a></li>
-              <li>Under 21</li>
+              <li><details id="yeti">
+                <summary>Yeti</summary>
+                <p>In 2018, I built Yeti, a full-fledged e-commerce platform where employees could buy ski lift tickets at corporate rates.</p>
+                <p>Skiers could browse tickets, check out and track orders in Yeti. I built a dedicated portal for sellers called Himalaya.</p>
+                <p>I built both on serverless microservices. I integrated Square for all payments and designed a fault-tolerant locking mechanism that scaled with order volume.</p>
+                <p>We never processed an incorrect payment or oversold a ticket.</p>
+                <p>Yeti handled US$2 million in ticket sales a year until COVID hit.</p>
+              </details></li>
+              <li><details id="under-21">
+                <summary>Under 21</summary>
+                <p>In fall 2013, I built Under 21, a social network for exchange students at Hong Kong Baptist University (HKBU).</p>
+                <p>Students could search the feed, share photos and videos, comment and react.</p>
+                <p>I built a two-way WeChat integration. When someone commented or reacted to a post, the author got a WeChat notification. They could reply in the same thread or use it to publish a new post to the feed.</p>
+                <p>At its peak, Under 21 had over 200 daily active users who exchanged thousands of messages a day.</p>
+              </details></li>
               <li><details id="xmusic">
                 <summary>xMusic</summary>
                 <p>Using the built-in iOS music player, I kept thinking about how much nicer it would be to control playback without looking at the screen. That became xMusic.</p>
                 <p>Some of my earliest customers became longtime friends.</p>
-                <p data-angle="product">I designed the gestures, set the price and marketed the app myself. When listeners asked for more control over the look of the player, I added custom wallpapers, fonts and text sizes.</p>
-                <p data-angle="engineering">I wrote the iOS app in Objective-C. I replaced buttons on the Now Playing screen with gestures so listeners could rewind a passage without looking down.</p>
+                <p>I designed the gestures, set the price and marketed the app myself. When listeners asked for more control over the look of the player, I added custom wallpapers, fonts and text sizes.</p>
+                <p>I wrote the iOS app in Objective-C. I replaced buttons on the Now Playing screen with gestures so listeners could rewind a passage without looking down.</p>
                 <p>xMusic ranked fifth on the App Store’s Top 10 Apps chart in China in June 2012 and sixth in July.</p>
                 <div class="xmusic-screenshots">
                   <img src="assets/archive/xmusic-player.png" width="650" height="490" loading="lazy" alt="xMusic playback and music library screens">
@@ -190,7 +206,14 @@
           <div class="phase" data-stage="scale">
             <h4>1 → 100</h4>
             <ul aria-label="On my own time, scaling up">
-              <li>IP Patent Tracking System</li>
+              <li><details id="keyi">
+                <summary>IP Case Tracking System</summary>
+                <p>I led the design and delivery of the case tracking system for Beijing Keyi Intellectual Property Agency (<span lang="zh-Hans">北京科亿知识产权代理事务所</span>). Keyi ranked first in China by patent application volume every year from 2014 through 2021.</p>
+                <p>When a patent examiner raised an objection, the notice went to Keyi first. Every day it spent at the agency gave the client one less day to consult the inventor, decide whether to amend the claims and prepare a response.</p>
+                <p>A missed deadline could cost the client their application. I designed the workflow so that as soon as Keyi received a notice, the system updated the case and sent the notice to the right client.</p>
+                <p>We used a publish–subscribe architecture to keep all processors in sync. Every change to a case generated an event. When a notice arrived from the patent office, the processors that updated the case status and notified the client worked from the same event.</p>
+                <p>The system handles 100,000 cases and 500,000 legal notices a year.</p>
+              </details></li>
             </ul>
           </div>
         </article>
