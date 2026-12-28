@@ -224,17 +224,59 @@ reset.onclick = () => {
   filterWork(null)
 }
 
+// Keep the summary visible and let the stage filter choose which lists to reveal.
+const narrowWork = matchMedia('(max-width: 900px)')
+for (const [index, group] of [...workList.children].entries()) {
+  const heading = group.querySelector('h3')
+  const label = heading.textContent
+  const toggle = document.createElement('button')
+  toggle.type = 'button'
+  toggle.textContent = label
+  const phases = [...group.querySelectorAll('.phase')]
+  toggle.setAttribute('aria-controls', phases.map(phase =>
+    phase.id = `work-${index}-${phase.dataset.stage}`
+  ).join(' '))
+  function expand(open) {
+    toggle.setAttribute('aria-expanded', open)
+    group.classList.toggle('collapsed', !open)
+  }
+  toggle.onclick = () => expand(group.classList.contains('collapsed'))
+  function layout() {
+    heading.replaceChildren(narrowWork.matches ? toggle : label)
+    expand(!narrowWork.matches || !!group.querySelector('details[open], :target'))
+  }
+  function revealProject() {
+    const project = group.querySelector('details:target')
+    if (!project) return
+    if (project.closest('.phase').hidden) filterWork(null)
+    expand(true)
+    project.open = true
+    project.scrollIntoView()
+  }
+  narrowWork.addEventListener('change', layout)
+  window.addEventListener('hashchange', revealProject)
+  layout()
+  if (group.querySelector('details:target')) requestAnimationFrame(revealProject)
+}
+
 // Preview the geometry without switching the text until activation.
-const lenses = document.querySelectorAll('[data-lens]')
-const angles = document.querySelectorAll('[data-angle]')
+const lenses = document.querySelectorAll('#work [data-lens]')
 let pinnedLens
 function previewLens(lens = pinnedLens) {
   const direction = lens === 'product' ? -1 : lens === 'engineering' ? 1 : 0
   for (const update of refresh) update(direction)
 }
-function selectLens(lens) {
-  for (const button of lenses) button.setAttribute('aria-pressed', button.dataset.lens === lens)
-  for (const copy of angles) copy.hidden = copy.dataset.angle !== lens
+// Work and leadership have independent summaries. Project details stay intact.
+for (const group of document.querySelectorAll('.lenses')) {
+  const buttons = group.querySelectorAll('[data-lens]')
+  const summaries = group.closest('section').querySelectorAll('.byline [data-angle], #principles > [data-angle]')
+  function selectLens(lens) {
+    for (const button of buttons) button.setAttribute('aria-pressed', button.dataset.lens === lens)
+    for (const copy of summaries) copy.hidden = copy.dataset.angle !== lens
+  }
+  for (const button of buttons) button.addEventListener('click', () => selectLens(button.dataset.lens))
+  selectLens('product')
+  group.hidden = false
 }
 for (const button of lenses) {
   const lens = button.dataset.lens
@@ -246,13 +288,10 @@ for (const button of lenses) {
     if (button.matches(':focus-visible')) previewLens(lens)
   }
   button.onblur = () => {
-    if (!document.querySelector('[data-lens]:hover')) previewLens()
+    if (!document.querySelector('#work [data-lens]:hover')) previewLens()
   }
   button.onclick = () => {
     pinnedLens = lens
-    selectLens(lens)
     previewLens()
   }
 }
-selectLens('product')
-for (const group of document.querySelectorAll('.lenses')) group.hidden = false
